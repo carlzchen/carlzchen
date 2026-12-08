@@ -23,7 +23,7 @@ carl = {
 | [**Enterprise AI Agents**](https://github.com/carlzchen/enterprise-ai-agents) | Enterprise knowledge-base Q&A over manuals, specs and CAD drawings (multimodal RAG), plus an email-driven multi-agent order workflow | 1,000-question benchmark · 88.2% accuracy on manual questions · 210/210 intent detection |
 | [**Signal Lab**](https://github.com/carlzchen/cyron-signal-lab) | Can an LLM read A-share earnings previews, and does that make money? An event study on 4,031 announcements, distilled into Qwen3-1.7B | 0.93 out-of-sample sentiment correlation · spoiler: no free alpha 🙃 |
 | [**MarketPulse**](https://github.com/carlzchen/marketpulse) | Real-time A-share market monitor and stock screener with pluggable data sources | Mobile-first, accessible design |
-| [**MCP Playground**](https://github.com/carlzchen/mcp-playground) | Experiments with Model Context Protocol servers, transports and middleware | stdio · HTTP · tool calling |
+| [**Nexus**](https://github.com/carlzchen/cyron-nexus) | IPO due-diligence engine: LLM extracts facts from filings, versioned rules and a Neo4j graph flag hidden related parties | 467/483 facts verified against source on a real BSE issuer · 1,582 tests |
 
 Plus 20+ other projects along the way: Text-to-SQL analytics, CAD-drawing RAG, an ERP/PLM system in Spring Boot + Vue,
 local speech-to-text and text-to-speech, web scraping pipelines, and a couple of web apps running on my own cloud server.
